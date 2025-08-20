@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Inventario</string>
+    <string name="hint_nombre">Nombre del producto</string>
+    <string name="hint_descripcion">Descripción del producto</string>
+    <string name="hint_id_talla">ID de talla</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="hint_id_categoria">ID de categoría</string>
+    <string name="btn_seleccionar_imagen">Seleccionar imagen</string>
+    <string name="btn_guardar">Guardar producto</string>
+    <string name="img_producto_desc">Imagen del producto</string>
+
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_iniciar_sesion">Iniciar sesión</string>
+    <string name="login_title">Inicio de sesión</string>
+    <string name="login_error_campos">Completa todos los campos</string>
+    <string name="login_error_credenciales">Credenciales inválidas</string>
+    <string name="login_exito">Sesión iniciada correctamente</string>
+    <string name="login_verificando">Verificando…</string>
+</resources>

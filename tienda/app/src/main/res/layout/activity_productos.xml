@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/productosLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo">
+
+    <TextView
+        android:id="@+id/tv_panel_admin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Normas de la Boutique A &amp;Y"
+        android:textColor="#090909"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/tv_panel_admin"
+        android:layout_above="@id/bottom_icon_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="60dp"
+            android:orientation="vertical"
+            android:background="#B4FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Misión"
+                android:textColor="#090909"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nuestra misión es ofrecer una experiencia de compra única y satisfactoria a nuestros clientes, brindando productos de alta calidad y un excelente servicio. Nos comprometemos a innovar constantemente y adaptar nuestro catálogo a las tendencias del mercado, asegurando la satisfacción de nuestros clientes en cada visita."
+                android:textColor="#333333"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Visión"
+                android:textColor="#090909"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nuestra visión es ser la boutique líder en el sector de la moda, reconocida por nuestra variedad de productos y un servicio al cliente excepcional. Aspiramos a expandir nuestra presencia a nivel nacional e internacional, estableciendo la boutique A&amp;Y como un referente en el comercio de moda."
+                android:textColor="#333333"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Política"
+                android:textColor="#090909"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="En la boutique A&amp;Y, nos comprometemos a:\n\n- Mantener la calidad de nuestros productos.\n- Garantizar un ambiente de trabajo seguro y respetuoso para nuestros empleados.\n- Proteger la información personal de nuestros clientes y empleados.\n- Mejorar continuamente nuestros procesos y servicios basados en la retroalimentación recibida."
+                android:textColor="#333333"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Normas de Utilización de la App para Inventario"
+                android:textColor="#090909"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="- Acceso autorizado: Solo el personal autorizado podrá acceder a la aplicación.\n- Registro preciso: Se debe ingresar información precisa sobre cada producto en el inventario.\n- Actualización constante: Mantener el inventario actualizado es esencial.\n- Uso responsable: Utilizar la aplicación de manera profesional.\n- Reportes de errores: Cualquier fallo técnico debe ser reportado al administrador.\n- Confidencialidad: La información es confidencial y no debe ser compartida.\n- Cumplimiento de normas de seguridad: Seguir las normas establecidas para el uso de dispositivos."
+                android:textColor="#333333"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:id="@+id/bottom_icon_bar"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:background="#F6F5F6"
+        android:elevation="12dp"
+        android:weightSum="5">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageButton
+                android:id="@+id/btn_salir"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/menu"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="salir"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Salir"
+                android:textColor="#040404"
+                android:textSize="12sp" />
+        </LinearLayout>
+        <!-- Icono 1: Ver productos -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageButton
+                android:id="@+id/btn_ver_productos"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/producto"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Ver Productos"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Productos"
+                android:textColor="#050505"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Icono 2: Agregar categoría -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageButton
+                android:id="@+id/btn_agregar_categoria"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/categoria"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Agregar Categoría"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Categoría"
+                android:textColor="#040404"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Icono 3: Agregar talla -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageButton
+                android:id="@+id/btn_agregar_talla"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/talla"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Agregar Talla"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Talla"
+                android:textColor="#000000"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Icono 4: Ver usuarios -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageButton
+                android:id="@+id/btn_ver_usuarios"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/usuario"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Ver Usuarios"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Usuarios"
+                android:textColor="#040404"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>
